@@ -1,0 +1,57 @@
+# Private AI agent guides, kept on this machine only
+AGENTS.md
+CLAUDE.md
+CLAUDE.local.md
+.claude/
+
+# Secrets and local settings
+.env
+.env.*
+!.env.example
+*.kubeconfig
+kubeconfig
+*.pem
+*.key
+
+# Binaries and tools downloaded by the Makefile
+bin/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+Dockerfile.cross
+
+# Test output
+*.test
+*.out
+coverage.html
+
+# Go workspace
+go.work
+go.work.sum
+
+# Web page
+node_modules/
+web/dist/
+
+# Local Minecraft worlds and backups
+/data/
+/worlds/
+/backups/
+
+# Logs and temporary files
+*.log
+*.tmp
+tmp/
+
+# Editors
+.idea/
+.vscode/
+.zed/
+*.swp
+*.swo
+*~
+
+# macOS
+.DS_Store
